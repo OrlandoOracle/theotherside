@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Other Side — An Award-Winning Magic Game Show</title>
+    <meta name="description" content="The Other Side is an award-winning interactive magic game show by Sebastian Gerhardt. This isn't a show you watch — it's a show you play. Winner: Best Magic Show (Orlando Fringe 2023), Best Ensemble (2024).">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="The Other Side — An Award-Winning Magic Game Show">
+    <meta property="og:description" content="This isn't a show you watch — it's a show you play. An immersive magic game show experience touring nationally.">
+    <meta property="og:image" content="https://theotherside.show/assets/Magic-Door.webp">
+    <meta property="og:url" content="https://theotherside.show">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Other Side">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@Orlando_Oracle">
+    <meta name="twitter:creator" content="@Orlando_Oracle">
+    <meta name="twitter:title" content="The Other Side — Magic Game Show">
+    <meta name="twitter:description" content="This isn't a show you watch — it's a show you play. Award-winning interactive magic game show touring nationally.">
+    <meta name="twitter:image" content="https://theotherside.show/assets/Magic-Door.webp">
+
+    <!-- Additional SEO Meta Tags -->
+    <meta name="author" content="Sebastian Gerhardt">
+    <meta name="keywords" content="the other side, magic game show, interactive magic, sebastian gerhardt, orlando oracle, orlando fringe, touring magic show, live magic experience">
+    <link rel="canonical" href="https://theotherside.show">
+    <meta name="robots" content="index, follow">
+
+    <!-- Performance: Preload critical resources -->
+    <link rel="preload" as="video" href="assets/PreShow_Loop_StaticTVClouds_v1.mp4" type="video/mp4">
+    <link rel="preload" as="image" href="assets/Magic-Door.webp" type="image/webp">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js" defer></script>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Structured Data: Event JSON-LD -->
+    <script type="application/ld+json">
+    [
+        {
+            "@context": "https://schema.org",
+            "@type": "TheaterEvent",
+            "name": "The Other Side — An Interactive Magic Game Show",
+            "description": "An award-winning interactive magic game show. This isn't a show you watch — it's a show you play.",
+            "performer": {
+                "@type": "Person",
+                "name": "Sebastian Gerhardt",
+                "alternateName": "The Orlando Oracle"
+            },
+            "organizer": {
+                "@type": "Person",
+                "name": "Sebastian Gerhardt"
+            },
+            "image": "https://theotherside.show/assets/Magic-Door.webp",
+            "url": "https://theotherside.show",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "startDate": "2026-04-18T20:00",
+            "location": {
+                "@type": "PerformingArtsTheater",
+                "name": "The Paramount Theatre",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Austin",
+                    "addressRegion": "TX",
+                    "addressCountry": "US"
+                }
+            }
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "TheaterEvent",
+            "name": "The Other Side — An Interactive Magic Game Show",
+            "startDate": "2026-05-09T20:00",
+            "location": {
+                "@type": "PerformingArtsTheater",
+                "name": "The Basement East",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Nashville",
+                    "addressRegion": "TN",
+                    "addressCountry": "US"
+                }
+            },
+            "performer": { "@type": "Person", "name": "Sebastian Gerhardt" },
+            "url": "https://theotherside.show"
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "TheaterEvent",
+            "name": "The Other Side — An Interactive Magic Game Show",
+            "startDate": "2026-06-06T20:00",
+            "location": {
+                "@type": "PerformingArtsTheater",
+                "name": "Orlando Fringe Festival",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Orlando",
+                    "addressRegion": "FL",
+                    "addressCountry": "US"
+                }
+            },
+            "performer": { "@type": "Person", "name": "Sebastian Gerhardt" },
+            "url": "https://theotherside.show"
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "TheaterEvent",
+            "name": "The Other Side — An Interactive Magic Game Show",
+            "startDate": "2026-07-11T20:00",
+            "location": {
+                "@type": "PerformingArtsTheater",
+                "name": "The Den Theatre",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Chicago",
+                    "addressRegion": "IL",
+                    "addressCountry": "US"
+                }
+            },
+            "performer": { "@type": "Person", "name": "Sebastian Gerhardt" },
+            "url": "https://theotherside.show"
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "TheaterEvent",
+            "name": "The Other Side — An Interactive Magic Game Show",
+            "startDate": "2026-08-15T20:00",
+            "location": {
+                "@type": "PerformingArtsTheater",
+                "name": "The McKittrick Hotel",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "New York",
+                    "addressRegion": "NY",
+                    "addressCountry": "US"
+                }
+            },
+            "performer": { "@type": "Person", "name": "Sebastian Gerhardt" },
+            "url": "https://theotherside.show"
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "TheaterEvent",
+            "name": "The Other Side — An Interactive Magic Game Show",
+            "startDate": "2026-09-19T20:00",
+            "location": {
+                "@type": "PerformingArtsTheater",
+                "name": "The Magic Castle",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Los Angeles",
+                    "addressRegion": "CA",
+                    "addressCountry": "US"
+                }
+            },
+            "performer": { "@type": "Person", "name": "Sebastian Gerhardt" },
+            "url": "https://theotherside.show"
+        }
+    ]
+    </script>
+</head>
+<body>
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#hero" class="nav-wordmark">THE OTHER SIDE</a>
+            <ul class="nav-menu" id="nav-menu" role="menubar">
+                <li role="none"><a href="#about-show" class="nav-link" role="menuitem">The Show</a></li>
+                <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
+                <li role="none"><a href="#press" class="nav-link" role="menuitem">Press</a></li>
+                <li role="none"><a href="#tour" class="nav-link" role="menuitem">Tour Dates</a></li>
+                <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+            </ul>
+            <a href="#tour" class="nav-cta">Get Tickets</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true">
+        <ul class="mobile-nav-links">
+            <li><a href="#about-show" class="mobile-link">The Show</a></li>
+            <li><a href="#experience" class="mobile-link">Experience</a></li>
+            <li><a href="#press" class="mobile-link">Press</a></li>
+            <li><a href="#tour" class="mobile-link">Tour Dates</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#tour" class="mobile-link mobile-cta">Get Tickets</a></li>
+        </ul>
+    </div>
+
+    <!-- ===== SECTION 1: HERO ===== -->
+    <section id="hero" class="hero">
+        <div class="hero-video-bg">
+            <video autoplay muted loop playsinline poster="assets/Magic-Door.webp">
+                <source src="assets/PreShow_Loop_StaticTVClouds_v1.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-fog" aria-hidden="true"></div>
+        <div class="hero-content">
+            <p class="hero-pretitle">AN AWARD-WINNING MAGIC GAME SHOW</p>
+            <h1 class="hero-title">THE OTHER <span class="accent-glow">SIDE</span></h1>
+            <p class="hero-tagline">This isn't a show you watch &mdash; it's a show you play.</p>
+            <div class="hero-ctas">
+                <a href="#tour" class="btn btn-primary">Get Tickets</a>
+                <a href="#" class="btn btn-ghost" id="trailer-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                    Watch Trailer
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 2: WHAT IS THE OTHER SIDE? ===== -->
+    <section id="about-show" class="about-show">
+        <div class="about-show-glow" aria-hidden="true"></div>
+        <div class="container">
+            <p class="section-label reveal-up">THE SHOW</p>
+            <h2 class="section-heading reveal-up">What Is The Other Side?</h2>
+            <div class="about-show-text reveal-up">
+                <p>The Other Side is not a traditional magic show. It's a fully interactive game show where the audience isn't watching the action &mdash; they <em>are</em> the action. Every seat is a contestant's chair. Every moment is a chance to play.</p>
+                <p>Blending sleight-of-hand illusion, psychological mind games, and theatrical storytelling, The Other Side transforms a room full of strangers into a team of co-conspirators, competing and collaborating their way through an evening of impossible moments.</p>
+                <p>Winner of <strong>Best Magic Show</strong> at the Orlando Fringe Festival (2023) and <strong>Best Ensemble</strong> (2024), The Other Side has been called "the most fun you can have in a theater" and is now touring nationally.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- ===== SECTION 3: PRESS & AWARDS ===== -->
+    <section id="press" class="press">
+        <div class="container">
+            <p class="section-label reveal-up">PRESS &amp; AWARDS</p>
+            <h2 class="section-heading reveal-up">Critical Acclaim</h2>
+
+            <!-- Award Laurels -->
+            <div class="awards-grid">
+                <div class="award-laurel laurel-anim">
+                    <div class="laurel-wrap">
+                        <svg class="laurel-svg" viewBox="0 0 200 100" aria-hidden="true">
+                            <path class="laurel-left" d="M60 90 C30 80, 10 50, 20 20 C25 30, 35 45, 60 55 C40 50, 25 35, 25 20 C30 35, 45 50, 65 58 C50 48, 38 32, 35 18 C42 35, 55 52, 70 62" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path class="laurel-right" d="M140 90 C170 80, 190 50, 180 20 C175 30, 165 45, 140 55 C160 50, 175 35, 175 20 C170 35, 155 50, 135 58 C150 48, 162 32, 165 18 C158 35, 145 52, 130 62" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <div class="laurel-text">
+                            <span class="laurel-year">2023</span>
+                            <span class="laurel-award">Best Magic Show</span>
+                            <span class="laurel-org">Orlando Fringe Festival</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="award-laurel laurel-anim">
+                    <div class="laurel-wrap">
+                        <svg class="laurel-svg" viewBox="0 0 200 100" aria-hidden="true">
+                            <path class="laurel-left" d="M60 90 C30 80, 10 50, 20 20 C25 30, 35 45, 60 55 C40 50, 25 35, 25 20 C30 35, 45 50, 65 58 C50 48, 38 32, 35 18 C42 35, 55 52, 70 62" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path class="laurel-right" d="M140 90 C170 80, 190 50, 180 20 C175 30, 165 45, 140 55 C160 50, 175 35, 175 20 C170 35, 155 50, 135 58 C150 48, 162 32, 165 18 C158 35, 145 52, 130 62" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <div class="laurel-text">
+                            <span class="laurel-year">2024</span>
+                            <span class="laurel-award">Best Ensemble</span>
+                            <span class="laurel-org">Orlando Fringe Festival</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Press Quotes -->
+            <div class="press-quotes">
+                <blockquote class="press-quote reveal-up">
+                    <p>&ldquo;The most fun you can have in a theater. Gerhardt doesn't just perform magic &mdash; he builds a world and invites you to live in it for an hour.&rdquo;</p>
+                    <cite>Orlando Weekly</cite>
+                </blockquote>
+                <blockquote class="press-quote reveal-up">
+                    <p>&ldquo;Part magic show, part game show, all heart. The Other Side is the rare theatrical experience that makes you forget you're sitting in an audience.&rdquo;</p>
+                    <cite>Fringe Review</cite>
+                </blockquote>
+                <blockquote class="press-quote reveal-up">
+                    <p>&ldquo;Sebastian Gerhardt has found the perfect formula: wonder, laughter, and genuine human connection. A must-see.&rdquo;</p>
+                    <cite>Central Florida Arts</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- ===== SECTION 4: THE EXPERIENCE ===== -->
+    <section id="experience" class="experience">
+        <div class="experience-bg">
+            <picture>
+                <source srcset="assets/Ghostbusters.webp" type="image/webp">
+                <img src="assets/Ghostbusters.jpg" alt="" class="experience-bg-img" loading="lazy">
+            </picture>
+            <div class="experience-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="experience-card reveal-up">
+                <p class="section-label">THE EXPERIENCE</p>
+                <h2 class="section-heading">Step Through the Door</h2>
+                <p>The lights drop. A hush falls over the room. And then &mdash; the impossible begins. You feel the cards change in your own hands. You watch a thought pulled from a stranger's mind. You make choices that alter the course of the show.</p>
+                <p>The Other Side isn't performed <em>at</em> you. It's performed <em>with</em> you. Every audience shapes the show differently. Every night is unrepeatable.</p>
+                <blockquote class="experience-pullquote">
+                    &ldquo;I wanted to build something where the audience walks out saying 'we did that together' &mdash; not 'he fooled us.'&rdquo;
+                    <cite>&mdash; Sebastian Gerhardt</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- ===== SECTION 5: TOUR DATES ===== -->
+    <section id="tour" class="tour">
+        <div class="container">
+            <p class="section-label reveal-up">TOUR DATES</p>
+            <h2 class="section-heading reveal-up">See The Show</h2>
+            <div class="tour-grid" id="tour-grid">
+                <!-- Rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- ===== SECTION 6: ABOUT / CAST ===== -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <picture>
+                        <source srcset="assets/CardSpring-Final.webp" type="image/webp">
+                        <img src="assets/CardSpring-Final.jpg" alt="Sebastian Gerhardt performing a card spring" loading="lazy">
+                    </picture>
+                </div>
+                <div class="about-content reveal-right">
+                    <p class="section-label">ABOUT</p>
+                    <h2 class="section-heading">Sebastian Gerhardt</h2>
+                    <p>Born in Oslo, Norway, Sebastian Gerhardt began performing magic at age seven &mdash; captivated by the way close-up magic created instant connection between strangers.</p>
+                    <p>That same passion has taken him from living rooms to boardrooms, with performances for SunTrust, Lockheed Martin, LG, Wells Fargo, and the Orlando Magic. He's an award-winning member of the International Brotherhood of Magicians, recognized in <em>MagicSeen</em> and <em>MAGIC Magazine</em>, and served as the official magician of the Orlando Magic.</p>
+                    <p>After surviving a battle with brain cancer in 2018, Sebastian brings more than tricks to the stage &mdash; he brings a message: that miracles, when real, can transform people. The Other Side is the culmination of that belief.</p>
+                    <a href="https://orlandooracle.com" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">Visit OrlandoOracle.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- ===== SECTION 7: NEWSLETTER / SOCIAL ===== -->
+    <section id="newsletter" class="newsletter">
+        <div class="newsletter-glow" aria-hidden="true"></div>
+        <div class="container">
+            <div class="newsletter-card reveal-up">
+                <p class="section-label">BE THE FIRST TO KNOW</p>
+                <h2 class="section-heading">Cross Over First</h2>
+                <p>Join the inner circle for early access to tour dates, exclusive behind-the-scenes content, and first dibs on tickets.</p>
+                <form class="newsletter-form" id="newsletter-form" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="f5a043e6-8f1c-4a3e-9a29-12d12e145684">
+                    <input type="hidden" name="subject" value="Newsletter Signup — TheOtherSide.show">
+                    <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                    <div class="newsletter-input-group">
+                        <input type="email" name="email" placeholder="Enter your email" required aria-label="Email address">
+                        <button type="submit" class="btn btn-primary">Notify Me</button>
+                    </div>
+                </form>
+                <div class="social-row">
+                    <a href="https://www.instagram.com/sebastian.gerhardt/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm-4.162 9.837a6.162 6.162 0 1112.324 0 6.162 6.162 0 01-12.324 0zM12 16a4 4 0 110-8 4 4 0 010 8zm4.965-10.405a1.44 1.44 0 112.881.001 1.44 1.44 0 01-2.881-.001z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/sebastianthemagician" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    </a>
+                    <a href="https://www.threads.com/@sebastian.gerhardt" target="_blank" rel="noopener noreferrer" aria-label="Threads" class="social-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 013.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.12.51 2.043 1.313 2.597 2.284.65 1.134.94 2.388.86 3.667-.093 1.514-.585 2.84-1.462 3.932-1.315 1.64-3.294 2.422-5.897 2.342l-.028.002zm.43-11.942c-1.053.055-1.846.318-2.366.789a1.701 1.701 0 00-.635 1.39c.033.627.341 1.106.84 1.405.532.32 1.238.478 1.99.443h.013c1.012-.046 1.733-.44 2.204-1.201.46-.747.668-1.733.607-2.931a11.612 11.612 0 00-2.653.104v.001z"/></svg>
+                    </a>
+                    <a href="https://x.com/Orlando_Oracle" target="_blank" rel="noopener noreferrer" aria-label="X" class="social-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932zM17.61 20.644h2.039L6.486 3.24H4.298z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-contact">
+                <a href="tel:+18775678921" class="footer-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    (877) 567-8921
+                </a>
+                <a href="mailto:info@orlandooracle.com" class="footer-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    info@orlandooracle.com
+                </a>
+                <span class="footer-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Touring Nationwide
+                </span>
+            </div>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about-show">The Show</a>
+                <a href="#tour">Tour Dates</a>
+                <a href="#press">Press</a>
+                <a href="#about">About</a>
+                <a href="https://orlandooracle.com" target="_blank" rel="noopener noreferrer">OrlandoOracle.com</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sebastian Gerhardt. All rights reserved.</p>
+                <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7 14l5-5 5 5z"/></svg>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll-to-top FAB -->
+    <button class="scroll-top-fab" id="scroll-top-fab" aria-label="Scroll to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M7 14l5-5 5 5z"/></svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js" defer></script>
+</body>
+</html>
